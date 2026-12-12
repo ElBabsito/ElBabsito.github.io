@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.elbabsito.nuzlocke",
+    "sha256_cert_fingerprints": ["58:BF:82:8F:E4:A4:11:89:1E:56:EB:78:FB:6B:19:97:A6:5A:58:70:FB:9A:FF:DD:97:79:EF:9F:2F:67:86:B9"]
+  }
+}]
